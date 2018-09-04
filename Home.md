@@ -5,7 +5,10 @@ Running science experiments which are resource intensive and time consuming task
 
 ### Proposed solution
 
-Our project proposes a real time feedback system which the scientist can monitor the progress of the experiment by extracting the logs of the experiment and applying user defined custom transformations on the logs to visualize the status of the experiment in real time.
+Our project proposes a real time feedback system which the scientist 
+* Can monitor the progress of the experiment by extracting the logs of the experiment 
+* Can apply user defined custom transformations on the logs 
+* Visualizes the status of the experiment in real time post the transformation.
 
 ### Napkin diagram of the proposed solution
 ![Napkin diagram](https://github.com/airavata-courses/autobots/blob/develop/Napkin%20diagram.png)
