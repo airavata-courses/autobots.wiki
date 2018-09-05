@@ -11,7 +11,7 @@ Our project proposes a real time feedback system which the scientist
 * Visualizes the status of the experiment in real time post the transformation.
 
 ### Napkin diagram of the proposed solution
-![Napkin diagram](https://github.com/airavata-courses/autobots/blob/develop/Napkin%20diagram.png)
+![Napkin diagram](https://github.com/airavata-courses/autobots/blob/develop/docs/Napkin%20diagram.png)
 
 
  
