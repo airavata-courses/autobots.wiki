@@ -13,5 +13,6 @@ Our project proposes a real time feedback system which the scientist
 ### Napkin diagram of the proposed solution
 ![Napkin diagram](https://github.com/airavata-courses/autobots/blob/develop/docs/Napkin%20diagram.png)
 
-
+### Reference architecture for the proposed solution
+![Reference architecture](https://raw.githubusercontent.com/airavata-courses/autobots/develop/docs/Architecture.png)
  
