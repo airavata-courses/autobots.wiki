@@ -52,6 +52,29 @@ Note :- make sure no application is running on port 5000.
 > node app.js
 Express server listening on port:5000
 ```
+## Configuring kafka producer script
+### To go to the kafka producer directory
+```sh
+cd backend/twitter_feed_microservice/
+```
+Its always better to create a virtualenv and then execute the producer script
+### To create a virtualenv 
+```sh
+virtualenv --no-site-packages env 
+```
+### To install all the necessary packages
+```sh
+source env/bin/activate
+pip install -r requirements.txt
+```
+### To start the kafka producer
+```sh
+python twitter_data_producer.py
+```
+You should able to see something similar like 
+```sh
+Starting the kafka producer
+```
 Now the live demo can be seen on http://localhost:5000/
 
 Note :- The application works only on firefox and google chrome.
