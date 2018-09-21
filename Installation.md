@@ -28,3 +28,36 @@ Creating ksql-cli        ... done
 Creating control-center  ... done
 Creating ksql-datagen    ... done
 ```
+## Configuring and building Node application.
+
+Assumptions :- Node JS and NPM(node package manager should installed on the host/local system).
+### To build the application
+```sh
+$ cd ui/
+$ npm install 
+```
+You should be able to see the following.
+```sh
++ dependencies@0.0.1
+added 192 packages in 5.296s
+```
+### To start the application 
+```
+npm start
+```
+You should be able to see the following.
+Note :- make sure no application is running on port 5000.
+```sh
+> streaming@1.0.0 start /Users/gowthamkannan/AiravataProjects/airavata/autobots/ui
+> node app.js
+Express server listening on port:5000
+```
+Now the live demo can be seen on http://localhost:5000/
+
+Note :- The application works only on firefox and google chrome.
+
+
+
+
+
+
