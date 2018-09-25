@@ -28,6 +28,21 @@ Creating ksql-cli        ... done
 Creating control-center  ... done
 Creating ksql-datagen    ... done
 ```
+## Creating topic
+Once the docker setup is done, we need to create a topic from container using
+
+```sh
+$ docker-compose exec broker kafka-topics --create --zookeeper zookeeper:2181 --replication-factor 1 --partitions 1 --topic trump
+```
+Since all the containers are invoked by aliases, please make sure to add following lines in `/etc/hosts` file
+
+```
+127.0.0.1 kafka
+127.0.0.1 broker
+127.0.0.1 zookeeper
+```
+
+
 ## Configuring and building Node application.
 
 Assumptions :- Node JS and NPM(node package manager should installed on the host/local system).
