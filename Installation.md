@@ -67,6 +67,7 @@ virtualenv --no-site-packages env
 source env/bin/activate
 pip install -r requirements.txt
 ```
+To get the config credentials for twitter API, please contact us.
 ### To start the kafka producer
 ```sh
 python twitter_data_producer.py
