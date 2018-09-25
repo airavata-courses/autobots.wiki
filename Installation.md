@@ -7,7 +7,7 @@ The code base uses zookeeper and kafka services which needs to be started up bef
 clone the repository using 
 ```sh
 $ git clone https://github.com/airavata-courses/autobots.git
-$ git checkout master
+$ git checkout develop
 ```
 
 Make sure docker and docker-compose is already set up in the local machine. This project currently assumes that is there is an existing docker environment and docker-compose already present in the target machine. Once the installation is done, execute the following command to trigger the following command.
