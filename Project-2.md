@@ -6,4 +6,6 @@ For this we explored `tus` file upload protocol which supports resumable file up
 
 ### Architecture
 
+Tus protocol computes a hash for the partial file it has uploaded at particular point in time. when a connection is lost, it resumes the upload using the already computed hash value
+
 ![Tus architecture](https://github.com/airavata-courses/autobots/blob/master/docs/tus.png)
