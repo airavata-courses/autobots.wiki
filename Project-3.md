@@ -12,3 +12,16 @@ The containerized tus-server and tus-client are orchestrated using kubernetes pl
 3 replicas of pods are maintained per service. The load balancer is assigned with an external IP address. 
 
 The front end of app can be accessed from http://129.114.16.189:30001/
+
+### State of the pods after deployment
+Each service has a replication factor of 3 
+![Pods](https://github.com/airavata-courses/autobots/blob/master/docs/pods.png)
+
+### State of the service after deployment
+Each service has a load balancer assigned with an external IP to route the traffic to the respective pod
+![Pods](https://github.com/airavata-courses/autobots/blob/master/docs/services.png)
+
+
+### State of the deployment service after deployment
+The deployment service ensures that the exact number of replicas run all the times, if a particular pod goes down, the deployment service tries to spin up a new pod using the container image
+![Pods](https://github.com/airavata-courses/autobots/blob/master/docs/deployments.png)
