@@ -31,7 +31,12 @@ The deployment service ensures that the exact number of replicas run all the tim
 
 The docker private registry is hosted on Jetstream
 #### tus client docker image resoure
- [Tus-client-docker](http://js-169-230.jetstream-cloud.org:5000/tus-client:1.0)
+
+The image can be pulled using
+
+`docker pull js-169-230.jetstream-cloud.org:5000/tus-client:1.0`
 
 #### tus server docker image resource
-[Tus-server-docker](http://js-169-230.jetstream-cloud.org:5000/tus-server:1.0)
+The tus server image can be pulled using 
+
+`docker pull js-169-230.jetstream-cloud.org:5000/tus-server:1.0`
