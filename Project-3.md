@@ -25,3 +25,13 @@ Each service has a load balancer assigned with an external IP to route the traff
 ### State of the deployment service after deployment
 The deployment service ensures that the exact number of replicas run all the times, if a particular pod goes down, the deployment service tries to spin up a new pod using the container image
 ![Pods](https://github.com/airavata-courses/autobots/blob/master/docs/deployments.png)
+
+
+### Docker private registry
+
+The docker private registry is hosted on Jetstream
+#### tus client docker image resoure
+ js-169-230.jetstream-cloud.org:5000/tus-client:1.0
+
+#### tus server docker image resource
+ js-169-230.jetstream-cloud.org:5000/tus-server:1.0
