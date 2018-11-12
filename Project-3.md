@@ -10,3 +10,5 @@ Following is the high level architecture of the devops infrastructure.
 
 The containerized tus-server and tus-client are orchestrated using kubernetes platform. The pods in kubernetes interface with the external traffic using a load balancer. The load balancer in this case works as a reverse proxy.
 3 replicas of pods are maintained per service. The load balancer is assigned with an external IP address. 
+
+The front end of app can be accessed from http://129.114.16.189:30001/
