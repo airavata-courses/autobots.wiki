@@ -44,6 +44,7 @@ Similarly for the `tus-server` following is the state of the pods during rollout
  
 State of the pods after the rollout
 ![After rollout](https://github.com/airavata-courses/autobots/blob/master/docs/after_patch_server.png)
+
 ### Docker private registry
 
 The docker private registry is hosted on Jetstream
@@ -57,3 +58,9 @@ The image can be pulled using
 The tus server image can be pulled using 
 
 `docker pull js-169-230.jetstream-cloud.org:5000/tus-server:1.0`
+
+## Monitoring infra
+![Overview of the cluster](https://github.com/airavata-courses/autobots/blob/master/docs/kubernetes-cluster-overview.png)
+
+### Health of the deployment
+![Deployment health](https://github.com/airavata-courses/autobots/blob/master/docs/deployment-dashboard-pods.png)
