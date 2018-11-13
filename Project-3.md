@@ -60,6 +60,10 @@ The tus server image can be pulled using
 `docker pull js-169-230.jetstream-cloud.org:5000/tus-server:1.0`
 
 ## Monitoring infra
+Kubernetes does provide API access and also a dashboard to monitor the state of the deployments and pods
+
+Following is the state of deployment and cluster
+
 ![Overview of the cluster](https://github.com/airavata-courses/autobots/blob/master/docs/kubernetes-cluster-overview.png)
 
 ### State of the pods in deployment
