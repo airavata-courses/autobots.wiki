@@ -26,7 +26,24 @@ Each service has a load balancer assigned with an external IP to route the traff
 The deployment service ensures that the exact number of replicas run all the times, if a particular pod goes down, the deployment service tries to spin up a new pod using the container image
 ![Pods](https://github.com/airavata-courses/autobots/blob/master/docs/deployments.png)
 
+### Rollout of updates to services with zero downtime.
+Kubernetes provides mechanism for rollout of services with zero down time. This is achieved by spinning up new pods for a particular service and when the new services come back up the old containers with obsolete images are terminated. Following is the state of the client service when the deployment is happening
 
+![Client rollout](https://github.com/airavata-courses/autobots/blob/master/docs/client_rollout.png)
+
+We can see that total of 5 pods are present for `tus-client` which is supposed to have 3 replicas. The load balancer routes the traffic to the active pods with old image and switches to the pods with new image once the entire deployment is completed.
+
+Following is the state of the pods after the rollout.
+![After rollout](https://github.com/airavata-courses/autobots/blob/master/docs/after_patch_client.png)
+
+All the 3 pods are running with latest image.
+
+Similarly for the `tus-server` following is the state of the pods during rollout
+
+![Server during rollout](https://github.com/airavata-courses/autobots/blob/master/docs/server_rollout.png)
+ 
+State of the pods after the rollout
+![After rollout](https://github.com/airavata-courses/autobots/blob/master/docs/after_patch_server.png)
 ### Docker private registry
 
 The docker private registry is hosted on Jetstream
