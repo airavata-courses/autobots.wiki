@@ -62,5 +62,5 @@ The tus server image can be pulled using
 ## Monitoring infra
 ![Overview of the cluster](https://github.com/airavata-courses/autobots/blob/master/docs/kubernetes-cluster-overview.png)
 
-### Health of the deployment
+### State of the pods in deployment
 ![Deployment health](https://github.com/airavata-courses/autobots/blob/master/docs/deployment-dashboard-pods.png)
