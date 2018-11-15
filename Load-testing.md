@@ -1,4 +1,4 @@
-
+For the demo, we have considered the time limit for the tus server response time to be 1 sec
 ## Setting up tester
 
 clone the repository using 
