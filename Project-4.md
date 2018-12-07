@@ -26,7 +26,7 @@ With this approach, any number of pods can enter or exit the deployment and the 
 Following are the pods present under in a deployment
 ![Pods in deployment](https://github.com/airavata-courses/autobots/blob/master/docs/pods_list.png)
 
-Persistence storage state of the pods before any uploads
+Persistence storage state of each of the pods before any uploads
 
 ![State of pods before file upload](https://github.com/airavata-courses/autobots/blob/master/docs/Initial_State_of_pods.png)
 
