@@ -12,6 +12,10 @@
 * Another approach is to maintain a block storage which can be mounted across across all the pods. One advantage with this mounting approach is that all the uploaded files in one of the pod will be instantly available to rest of all pods in the deployment. 
   * One potential drawback with this approach is that there the block storage will be a single point of failure.
 
+### Proposed reference architecture
+
+Following is the reference architecture which describes the state management in kubernetes using shared block storage approach
+![Reference architecture](https://github.com/airavata-courses/autobots/blob/master/docs/Devops%20architecture_a4.png)
 
 ### Implementation
 
