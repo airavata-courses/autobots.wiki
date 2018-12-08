@@ -16,8 +16,7 @@ virtualenv --no-site-packages env
 source env/bin/activate
 pip install -r requirements.txt
 ```
-To start the tester 
-### To start the kafka producer
+### To start the tester 
 ```sh
 python tester.py $arg1 $arg2
 ```
