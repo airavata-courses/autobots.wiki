@@ -7,9 +7,9 @@ Also The application can be accessed from [Jetstream cloud](http://129.114.16.27
 
 
 
-### Continuous Integration -- Assignment 2
+### Continuous Integration -- Assignment 4
 
-The jenkins based CI server for assignment-2(tus protocol) is hosted on [jetstream cloud](http://129.114.17.7:8080/). Please contact us for credentials.
+The jenkins based CI server for assignment-4(tus protocol) is hosted on [jetstream cloud](http://129.114.17.7:8080/). Please contact us for credentials.
 
 ### Continuous deployment.
 The tus client and server are deployed to two different instances on jetstream which helps better demonstrate the protocol. The client can be accessible at [Tus client](http://129.114.16.189:30001/) 
